@@ -21,9 +21,9 @@ export default function Letter() {
   }, [])
 
   return (
-    <main className="h-screen flex items-center justify-center bg-pink-200 text-center p-6 overflow-hidden relative">
+    <main className="min-h-screen flex items-center justify-center bg-pink-200 text-center p-6 overflow-hidden relative">
       
-      {/* hearts background */}
+     {/* hearts background */}
       <div className="absolute inset-0 pointer-events-none">
         {hearts.map((heart, i) => (
           <span
@@ -46,8 +46,8 @@ export default function Letter() {
       </audio>
 
       {/* letter card */}
-      <div className="bg-white p-8 rounded-2xl shadow max-w-xl relative z-10">
-        <h1 className="text-2xl font-bold text-pink-500 mb-4">
+      <div className="bg-white p-6 sm:p-8 rounded-2xl shadow max-w-xl w-full relative z-10">
+        <h1 className="text-xl sm:text-2xl font-bold text-pink-500 mb-4">
           For my favorite person 🤍
         </h1>
 
